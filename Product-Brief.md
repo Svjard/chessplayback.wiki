@@ -80,18 +80,9 @@ Goals
 
 ## Milestone 1
 
-[Web](https://drive.google.com/file/d/12Mztv-w0nCktudyDaCjZLo1bhgLCjsf-/view?usp=share_link)
-[Mobile](https://drive.google.com/file/d/1T3IoHC9hHclJOcggTkekIkoN5xcM_vN-/view?usp=share_link)
-
-## Milestone 2
-
-[Web](https://drive.google.com/file/d/1XzCNrH148D1X8NIu16sJ2KxKInsL3QfJ/view?usp=share_link)
-[Mobile](https://drive.google.com/file/d/1nBepiZa7g66Y89mXrIl-y60N3IYrJ3-O/view?usp=share_link)
-
-## Milestone 3
-
-[Interactions](https://drive.google.com/file/d/10AY4eOg4uBtQdbzpn2wzj3ZBMurQXY6v/view?usp=share_link)
+[Web](https://drive.google.com/file/d/1BhOZiu8zoga6B_foo_u3AST35-5TkzxP/view?usp=sharing)
+[Mobile](https://drive.google.com/file/d/1Q-ElSfPGFlnS86kna8j5GKx6BRdhQ--Y/view?usp=sharing)
 
 ## Full Demo
 
-[Demo](https://drive.google.com/file/d/1kc2sLP1tzvLRlicZorIsC__k5sjvPonp/view?usp=share_link)
+[Demo](https://drive.google.com)
